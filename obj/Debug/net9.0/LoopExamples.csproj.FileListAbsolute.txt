@@ -1,0 +1,15 @@
+/Users/rezantopkan/Desktop/basic_Javascript_Projects/PackageExpress/LoopExamples/bin/Debug/net9.0/LoopExamples
+/Users/rezantopkan/Desktop/basic_Javascript_Projects/PackageExpress/LoopExamples/bin/Debug/net9.0/LoopExamples.deps.json
+/Users/rezantopkan/Desktop/basic_Javascript_Projects/PackageExpress/LoopExamples/bin/Debug/net9.0/LoopExamples.runtimeconfig.json
+/Users/rezantopkan/Desktop/basic_Javascript_Projects/PackageExpress/LoopExamples/bin/Debug/net9.0/LoopExamples.dll
+/Users/rezantopkan/Desktop/basic_Javascript_Projects/PackageExpress/LoopExamples/bin/Debug/net9.0/LoopExamples.pdb
+/Users/rezantopkan/Desktop/basic_Javascript_Projects/PackageExpress/LoopExamples/obj/Debug/net9.0/LoopExamples.GeneratedMSBuildEditorConfig.editorconfig
+/Users/rezantopkan/Desktop/basic_Javascript_Projects/PackageExpress/LoopExamples/obj/Debug/net9.0/LoopExamples.AssemblyInfoInputs.cache
+/Users/rezantopkan/Desktop/basic_Javascript_Projects/PackageExpress/LoopExamples/obj/Debug/net9.0/LoopExamples.AssemblyInfo.cs
+/Users/rezantopkan/Desktop/basic_Javascript_Projects/PackageExpress/LoopExamples/obj/Debug/net9.0/LoopExamples.csproj.CoreCompileInputs.cache
+/Users/rezantopkan/Desktop/basic_Javascript_Projects/PackageExpress/LoopExamples/obj/Debug/net9.0/LoopExamples.sourcelink.json
+/Users/rezantopkan/Desktop/basic_Javascript_Projects/PackageExpress/LoopExamples/obj/Debug/net9.0/LoopExamples.dll
+/Users/rezantopkan/Desktop/basic_Javascript_Projects/PackageExpress/LoopExamples/obj/Debug/net9.0/refint/LoopExamples.dll
+/Users/rezantopkan/Desktop/basic_Javascript_Projects/PackageExpress/LoopExamples/obj/Debug/net9.0/LoopExamples.pdb
+/Users/rezantopkan/Desktop/basic_Javascript_Projects/PackageExpress/LoopExamples/obj/Debug/net9.0/LoopExamples.genruntimeconfig.cache
+/Users/rezantopkan/Desktop/basic_Javascript_Projects/PackageExpress/LoopExamples/obj/Debug/net9.0/ref/LoopExamples.dll
